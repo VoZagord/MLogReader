@@ -1,0 +1,21 @@
+---- Minecraft Crash Report ----
+// Why did you do that?
+
+Time: 2026-12-14 15:05:44
+Description: Initializing game
+
+java.lang.RuntimeException: Mixin transformation of net.minecraft.client.renderer.GameRenderer failed
+	at net.fabricmc.loader.impl.launch.knot.KnotClassDelegate.getPostMixinClassByteArray(KnotClassDelegate.java:427)
+Caused by: org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered
+	at org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:392)
+Caused by: org.spongepowered.asm.mixin.throwables.MixinApplyError: Mixin apply for mod examplemod failed examplemod.mixins.json:GameRendererMixin from mod examplemod -> net.minecraft.client.renderer.GameRenderer: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException Critical injection failure: @Inject annotation on renderLevel could not find any targets matching 'renderWorld' in net.minecraft.client.renderer.GameRenderer.
+	at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.apply(MixinApplicatorStandard.java:600)
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.1
+	Java Version: 21.0.3, Microsoft
+	Fabric Mods: 
+		fabric-api: Fabric API 0.102.0+1.21.1
+		examplemod: Example Mod 1.0.0
+		sodium: Sodium 0.6.0

@@ -1,0 +1,29 @@
+---- Minecraft Crash Report ----
+// There are four lights!
+
+Time: 2026-12-14 14:22:10
+Description: Exception in server tick loop
+
+java.lang.OutOfMemoryError: Java heap space
+	at java.util.Arrays.copyOf(Arrays.java:3512)
+	at net.minecraft.nbt.ByteArrayTag.load(ByteArrayTag.java:45)
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 1.20.1
+	Minecraft Version ID: 1.20.1
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 17.0.10, Eclipse Adoptium
+	Memory: 2147483648 bytes (2048 MiB) / 2147483648 bytes (2048 MiB)
+	JVM Flags: 3 total; -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Xms512m -Xmx2048m
+	ModLauncher: 10.0.9+10.0.9+main.dcd20f30
+	FML Language Providers: 
+		minecraft@1.0
+		lowcodefml@47.2
+		javafml@47.2
+	Mod List: 
+		client-1.20.1-20230612.114412-srg.jar |Minecraft |minecraft |1.20.1 |DONE |Manifest: NOSIGNATURE
+		forge-1.20.1-47.2.20-universal.jar |Forge |forge |47.2.20 |DONE |Manifest: 84:ce:76:e8

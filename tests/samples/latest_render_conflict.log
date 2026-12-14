@@ -1,0 +1,4 @@
+[16:00:01] [main/INFO]: ModLauncher running: args [--fml.mcVersion, 1.20.1, --fml.neoForgeVersion, 47.1.106]
+[16:00:05] [main/INFO]: Found mod file OptiFine_1.20.1_HD_U_I6.jar
+[16:00:05] [main/INFO]: Found mod file embeddium-0.3.18+mc1.20.1.jar
+[16:00:08] [main/ERROR]: GL_INVALID_OPERATION in GameRenderer: OptiFine conflicts with Embeddium/Oculus
